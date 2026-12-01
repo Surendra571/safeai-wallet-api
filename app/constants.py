@@ -1,0 +1,1 @@
+MAX_BALANCE_PAISE = 2**63 - 1
